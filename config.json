@@ -1,0 +1,7 @@
+{
+    "model": "gpt-5-nano",
+    "weeks": 18,
+    "data_dir": ["data"],
+    "output_dir": ["output"],
+    "seed": null
+}

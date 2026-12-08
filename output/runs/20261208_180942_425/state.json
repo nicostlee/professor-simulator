@@ -1,0 +1,1664 @@
+{
+  "run_id": "20261208_180942_425",
+  "seed": 873240,
+  "week": 18,
+  "total_weeks": 18,
+  "stats": {
+    "favor": 71,
+    "quality": 48,
+    "stress": 52
+  },
+  "student_favor": {
+    "qing": 45,
+    "han": 69,
+    "hao": 70,
+    "xuan": 72,
+    "han2": 35,
+    "en": 52
+  },
+  "history": [
+    {
+      "week": 1,
+      "template_id": "c_add_course",
+      "title": "開學周的加簽風波",
+      "category": "course",
+      "category_label": "課程相關",
+      "speaker_id": "hao",
+      "speaker_name": "張家豪",
+      "speaker_type": "加簽大師型",
+      "is_npc": false,
+      "background": "開學第一週，熱門課早已額滿，教室外排長龍。張家豪是外系大三，常透過特例爭取名額，口吻像在談案子。",
+      "dialogue": "教授，我已經旁聽兩週，這門課對我很重要，我保證不會佔位子就站著聽也行。您看我誠意滿滿，能不能幫我留個名額？",
+      "choices": [
+        {
+          "id": 1,
+          "text": "這課名額都是先到先得，不能破例。",
+          "stance": "principle"
+        },
+        {
+          "id": 2,
+          "text": "好啦，這次算你一個，名額就留給你，但要趕快上康回來。",
+          "stance": "compromise"
+        },
+        {
+          "id": 3,
+          "text": "可以幫你加，但你得承諾參加實作並完成額外作業，名額只到期中為止。",
+          "stance": "conditional"
+        },
+        {
+          "id": 4,
+          "text": "我會請系辦或助教評估看看，交給他們處理",
+          "stance": "delegate"
+        }
+      ],
+      "choice_id": 1,
+      "choice_text": "這課名額都是先到先得，不能破例。",
+      "stance": "principle",
+      "stance_label": "堅持原則",
+      "reaction": "教授，你看我誠意滿滿，我已經旁聽兩週了，這次就算站著聽也行，您就留個名額給我吧，我保證不佔位子，讓其他同學也有機會。我已經想好下一次怎麼證明我的投入，這門課對我真的很重要！",
+      "mood": "無奈",
+      "analysis": {
+        "student_feeling": "他真的很在乎這門課，卻被硬性拒絕，心裡不甘又開始焦慮。",
+        "fairness": "維持制度公平最重要，開先例會讓其他同學覺得不公平，還可能壞掉規則的穩定性。",
+        "workload": "教授的工作量與壓力增加，還要處理可能的投訴與後續追蹤。",
+        "inner_voice": "天啊，這一個小小的便利，下一堂課就會變成常態，結果我變成站著的導師！",
+        "followup": {
+          "will_happen": true,
+          "category": "social",
+          "hint": "同學間會出現爭取旁聽名額的競爭與討論，造成社交層面的波動與壓力，日後多人可能嘗試以旁聽身分介入課程。"
+        },
+        "source": "llm"
+      },
+      "applied": {
+        "stats": {
+          "favor": -2,
+          "quality": 5,
+          "stress": 2
+        },
+        "students": {
+          "hao": -8,
+          "qing": 1,
+          "han2": 1
+        }
+      },
+      "weekly_stress": 1,
+      "stats_after": {
+        "favor": 48,
+        "quality": 75,
+        "stress": 33
+      },
+      "followup_from": null,
+      "followup_scheduled": {
+        "category": "social",
+        "hint": "同學間會出現爭取旁聽名額的競爭與討論，造成社交層面的波動與壓力，日後多人可能嘗試以旁聽身分介入課程。",
+        "due_week": 3,
+        "from_week": 1,
+        "from_title": "開學周的加簽風波"
+      },
+      "sources": {
+        "event": "llm",
+        "reaction": "llm",
+        "analysis": "llm"
+      }
+    },
+    {
+      "week": 2,
+      "template_id": "ad_room_change",
+      "title": "教室整修要換新間",
+      "category": "admin",
+      "category_label": "行政相關",
+      "speaker_id": "office",
+      "speaker_name": "系辦王姐",
+      "speaker_type": "系辦助理",
+      "is_npc": true,
+      "background": "系辦通知原教室下週整修，改到工學院最裡面那間。這是本學期第一次來找教授，剛好遇到開學加退選期間的忙碌。",
+      "dialogue": "老師，跟你說一下喔，教室下週要整修，會換到工學院最裡面的那間。這個改動是系辦安排，請你多多配合。",
+      "choices": [
+        {
+          "id": 1,
+          "text": "照規定走，這種變動得按流程申請，不是臨時就能改。",
+          "stance": "principle"
+        },
+        {
+          "id": 2,
+          "text": "好啦，換就換，我會配合，課程也會調整。",
+          "stance": "compromise"
+        },
+        {
+          "id": 3,
+          "text": "可以換，但要有正式公告和時間表，另外需要確保座位與設備沒問題。",
+          "stance": "conditional"
+        },
+        {
+          "id": 4,
+          "text": "這個交給系辦處理，讓王姐幫忙通知所有人並排好場次。",
+          "stance": "delegate"
+        }
+      ],
+      "choice_id": 2,
+      "choice_text": "好啦，換就換，我會配合，課程也會調整。",
+      "stance": "compromise",
+      "stance_label": "妥協答應",
+      "reaction": "老師，跟你說一下喔，這樣的改動也算系辦的事，我就怕你被學生問到底，等下我再去幫你排課表＋通知你學生的時間。換到工學院裡面那間，現場看起來也不會太慌，但這週開學期的忙又多了一個替代教室的說明，先慢慢跟你整理一下。",
+      "mood": "尷尬",
+      "analysis": {
+        "student_feeling": "他心裡其實有點衝突，但也覺得被照顧到，又怕以後再遇到相似情況就變成例外。",
+        "fairness": "對其他同學不公平，因為沒有走制度，像打先例一樣。",
+        "workload": "工作量似乎沒有減少，反而需要多花時間處理跟學生的解說與事後補充通知。",
+        "inner_voice": "如果再給我一個特例，下週換教室就變成例行流程，真的要考慮開個「特例獎金」了。",
+        "followup": {
+          "will_happen": true,
+          "category": "admin",
+          "hint": "學生會問為什麼不照規定，系辦和教務的課表再調整可能引發更多的特殊需求與流程混亂。"
+        },
+        "source": "llm"
+      },
+      "applied": {
+        "stats": {
+          "favor": 2,
+          "quality": -4,
+          "stress": -3
+        },
+        "students": {}
+      },
+      "weekly_stress": 1,
+      "stats_after": {
+        "favor": 50,
+        "quality": 71,
+        "stress": 31
+      },
+      "followup_from": null,
+      "followup_scheduled": {
+        "category": "admin",
+        "hint": "學生會問為什麼不照規定，系辦和教務的課表再調整可能引發更多的特殊需求與流程混亂。",
+        "due_week": 5,
+        "from_week": 2,
+        "from_title": "教室整修要換新間"
+      },
+      "sources": {
+        "event": "llm",
+        "reaction": "llm",
+        "analysis": "llm"
+      }
+    },
+    {
+      "week": 3,
+      "template_id": "s_solo_group",
+      "title": "期末分組再起波動",
+      "category": "social",
+      "category_label": "人際相關",
+      "speaker_id": "qing",
+      "speaker_name": "林筱晴",
+      "speaker_type": "乖巧認真型",
+      "is_npc": false,
+      "background": "第1週的加簽風波影響仍在，同學間對旁聽名額的分配有較多討論，日後可能有人以旁聽身分介入課程。這週是她第一次正式來找教授討論分組。",
+      "dialogue": "教授，我跟組員彼此都還不熟，能不能讓我們自己一組？我想把分組安排得更公平些。",
+      "choices": [
+        {
+          "id": 1,
+          "text": "抱歉，分組還是照原本程序走，不能改成自己一組。",
+          "stance": "principle"
+        },
+        {
+          "id": 2,
+          "text": "好，你們就自己一組，我照原則把名單排進去。",
+          "stance": "compromise"
+        },
+        {
+          "id": 3,
+          "text": "可以讓你自己一組，但需要提交完整分組計畫與組員名單，並在期中前再檢視一次進度。",
+          "stance": "conditional"
+        },
+        {
+          "id": 4,
+          "text": "自己一組？那我就改成授課評分雙人組好了，省得你們互相尻鍋。",
+          "stance": "humor"
+        }
+      ],
+      "choice_id": 3,
+      "choice_text": "可以讓你自己一組，但需要提交完整分組計畫與組員名單，並在期中前再檢視一次進度。",
+      "stance": "conditional",
+      "stance_label": "有條件通融",
+      "reaction": "教授，我懂了，這樣比較公平沒錯。那我跟組員會自己先定好名單和分工，再把分組計畫交上去，期中前再給您進度檢視就好。之前互動有提到旁聽名額的事，我們會盡量避免影響其他同學。",
+      "mood": "傻眼",
+      "analysis": {
+        "student_feeling": "我真的想讓分組更公平，別讓人覺得在收尾。",
+        "fairness": "這樣看起來對其他人不公平，也容易造成先例。",
+        "workload": "教授的工作量會再增加，需要審核計畫與追蹤進度。",
+        "inner_voice": "我的內心OS：『別被人情打敗，還是要照規定走』，但表情要和藹可親。",
+        "followup": {
+          "will_happen": true,
+          "category": "social",
+          "hint": "學生可能把自選分組變成新常態，導致分組動力與公平感出現新變數，進一步影響課堂互動。"
+        },
+        "source": "llm"
+      },
+      "applied": {
+        "stats": {
+          "favor": 2,
+          "quality": 1,
+          "stress": 4
+        },
+        "students": {
+          "qing": 6
+        }
+      },
+      "weekly_stress": 1,
+      "stats_after": {
+        "favor": 52,
+        "quality": 72,
+        "stress": 36
+      },
+      "followup_from": {
+        "category": "social",
+        "hint": "同學間會出現爭取旁聽名額的競爭與討論，造成社交層面的波動與壓力，日後多人可能嘗試以旁聽身分介入課程。",
+        "due_week": 3,
+        "from_week": 1,
+        "from_title": "開學周的加簽風波"
+      },
+      "followup_scheduled": null,
+      "sources": {
+        "event": "llm",
+        "reaction": "llm",
+        "analysis": "llm"
+      }
+    },
+    {
+      "week": 4,
+      "template_id": "sp_drink",
+      "title": "手搖飲來訪",
+      "category": "special",
+      "category_label": "特殊事件",
+      "speaker_id": "xuan",
+      "speaker_name": "吳宇軒",
+      "speaker_type": "時間管理失敗型",
+      "is_npc": false,
+      "background": "本週他因多個活動堆疊、時間管理失敗，第一次來找教授。手裡拎著杯子，說要表達感謝同時也想解決延期的問題。",
+      "dialogue": "欸教授……我這週真的炸了，時間根本追不上。這杯手搖先算是小小安撫，能不能讓我延期交作業？我真的會把進度補起來。",
+      "choices": [
+        {
+          "id": 1,
+          "text": "這種情況還是照原規定走，延期要按流程申請，不能特例。",
+          "stance": "principle"
+        },
+        {
+          "id": 2,
+          "text": "好啦這次就算延期，給你個下週五前交完的空間。",
+          "stance": "compromise"
+        },
+        {
+          "id": 3,
+          "text": "可以延期，但你得提交一份進度計畫和未來三週的排程報告，並且下週要提前通知。",
+          "stance": "conditional"
+        },
+        {
+          "id": 4,
+          "text": "好啦，杯子先放旁邊，我們等杯香變成分數香再說了，先回去整理行程吧。",
+          "stance": "humor"
+        }
+      ],
+      "choice_id": 4,
+      "choice_text": "好啦，杯子先放旁邊，我們等杯香變成分數香再說了，先回去整理行程吧。",
+      "stance": "humor",
+      "stance_label": "打哈哈",
+      "reaction": "欸教授……你這樣一說，我整個人都被救回來了欸。杯子先放旁邊，我會去整理行程，但真的下次不會再這樣拖了，這次補交也要算我一個。",
+      "mood": "尷尬",
+      "analysis": {
+        "student_feeling": "他心裡其實在想：這次被原諒了，進度還能補回來。",
+        "fairness": "對其他同學感覺不公平，會開先例，讓人以為拖延可獲得特例。",
+        "workload": "教授看起來工作量增加，因為要應對補交和維持規範的壓力升高。",
+        "inner_voice": "內心OS：喔喔，這招還挺管用的，下次要不要直接用笑話打發？",
+        "followup": {
+          "will_happen": true,
+          "category": "social",
+          "hint": "學生可能因情感安撫而對教授產生信任，但也可能認為可以用情緒因素換取延後，影響同儕互動與課堂參與。"
+        },
+        "source": "llm"
+      },
+      "applied": {
+        "stats": {
+          "favor": 0,
+          "quality": -1,
+          "stress": -4
+        },
+        "students": {
+          "xuan": 1
+        }
+      },
+      "weekly_stress": 1,
+      "stats_after": {
+        "favor": 52,
+        "quality": 71,
+        "stress": 33
+      },
+      "followup_from": null,
+      "followup_scheduled": null,
+      "sources": {
+        "event": "llm",
+        "reaction": "llm",
+        "analysis": "llm"
+      }
+    },
+    {
+      "week": 5,
+      "template_id": "ad_meeting",
+      "title": "系務會議臨時通知",
+      "category": "admin",
+      "category_label": "行政相關",
+      "speaker_id": "office",
+      "speaker_name": "系辦王姐",
+      "speaker_type": "系辦助理",
+      "is_npc": true,
+      "background": "系主任臨時召開系務會議，時間剛好撞上上課；再加上上週教室改動的混亂，這次可能影響課表與替代教室的安排。",
+      "dialogue": "老師，主任說明天下午要臨時開系務會議，大家都要到喔。這次也可能再改動課表，請你先準備好通知學生的說法。這種事情跟上週教室換間的麻煩是一脈相承。",
+      "choices": [
+        {
+          "id": 1,
+          "text": "這種臨時的會議我不能隨便改，還是照既定流程走，別讓學生看到混亂的排程。",
+          "stance": "principle"
+        },
+        {
+          "id": 2,
+          "text": "好啦，我就跟著系辦的排程走，課表會再調整，我會通知學生。",
+          "stance": "compromise"
+        },
+        {
+          "id": 3,
+          "text": "可以，但需要你們提供最終的新課表，並且同時安排好替代教室與通知流程，讓學生不會糊塗。",
+          "stance": "conditional"
+        },
+        {
+          "id": 4,
+          "text": "這件事交給系辦和助教處理，我只會跟著確認最終版本並通知學生。",
+          "stance": "delegate"
+        }
+      ],
+      "choice_id": 4,
+      "choice_text": "這件事交給系辦和助教處理，我只會跟著確認最終版本並通知學生。",
+      "stance": "delegate",
+      "stance_label": "交給制度",
+      "reaction": "老師，這樣就對了啦，系務會議、臨時通知，這可是跟上週教室換間一樣麻煩的串接欄，先準備好通知給學生。我就怕你被學生問到底，等下我再幫你把最新版本排好、路徑也通知你，省得你再被跑堂問。",
+      "mood": "不爽",
+      "analysis": {
+        "student_feeling": "他心裡想：反正交給流程，學生還是會被通知，但我就是被動地被牽著走。",
+        "fairness": "對其他同學不公平，可能開了特例的先例，因為大家都要照規定走。",
+        "workload": "對教授而言，工作量變得較可控，但仍需跟上臨時變動並做好通知準備。",
+        "inner_voice": "內心OS：『放心啦，交給制度就好，等會兒學生問我最新版本，我就拿著正確通知當作我的武器！』",
+        "followup": {
+          "will_happen": true,
+          "category": "course",
+          "hint": "學生可能因課表變動而出現時間衝突，且課程調整的討論會繼續延燒，教學與排程會進一步需要協調。"
+        },
+        "source": "llm"
+      },
+      "applied": {
+        "stats": {
+          "favor": 0,
+          "quality": 1,
+          "stress": -5
+        },
+        "students": {}
+      },
+      "weekly_stress": 1,
+      "stats_after": {
+        "favor": 52,
+        "quality": 72,
+        "stress": 29
+      },
+      "followup_from": {
+        "category": "admin",
+        "hint": "學生會問為什麼不照規定，系辦和教務的課表再調整可能引發更多的特殊需求與流程混亂。",
+        "due_week": 5,
+        "from_week": 2,
+        "from_title": "教室整修要換新間"
+      },
+      "followup_scheduled": null,
+      "sources": {
+        "event": "llm",
+        "reaction": "llm",
+        "analysis": "llm"
+      }
+    },
+    {
+      "week": 6,
+      "template_id": "s_classmate_complaint",
+      "title": "這樣不公平吧",
+      "category": "social",
+      "category_label": "人際相關",
+      "speaker_id": "han2",
+      "speaker_name": "黃詩涵",
+      "speaker_type": "意見很多型",
+      "is_npc": false,
+      "background": "她是系學會活動長，對課程規劃很有意見，這周第一次來找教授，聽說有人可補交的事讓她覺得不公平。",
+      "dialogue": "教授，我聽說有人可以補交，那我們準時交的學生怎麼辦？這樣真的公平嗎？我是代表大家來問的。",
+      "choices": [
+        {
+          "id": 1,
+          "text": "照規定走，補交的事要有申請和審核，才能考慮加入成績。",
+          "stance": "principle"
+        },
+        {
+          "id": 2,
+          "text": "好，我就照你說的把補交的部分算進去。",
+          "stance": "compromise"
+        },
+        {
+          "id": 3,
+          "text": "可以，但你得提供書面證據與流程說明，並接受院系的審核。",
+          "stance": "conditional"
+        },
+        {
+          "id": 4,
+          "text": "這個部分交給系辦處理，讓他們制定共通的規範與時程。",
+          "stance": "delegate"
+        }
+      ],
+      "choice_id": 1,
+      "choice_text": "照規定走，補交的事要有申請和審核，才能考慮加入成績。",
+      "stance": "principle",
+      "stance_label": "堅持原則",
+      "reaction": "教授我就說過要按規定走，這樣不公平就變成 loophole 了吧？我代表大家問的，補交要先申請、再審核，怎麼可能突然就放寬？如果有人已經按時交，結果又要靠運氣看能不能補進去，這不就是把我們的努力變成賭局？",
+      "mood": "無奈",
+      "analysis": {
+        "student_feeling": "其實我有點不爽，但只能照規定做下去。",
+        "fairness": "對其他同學看起來不公平，因為補交就能混過去像開了個不成文的先例。",
+        "workload": "審核補交申請會增加我的工作量和流程複雜度。",
+        "inner_voice": "我的內心OS：別動，規矩就是規矩，別讓人找到 loophole，免得我成為被放大鏡的對象。",
+        "followup": {
+          "will_happen": true,
+          "category": "social",
+          "hint": "學生間因補交爭議開始流言，團隊與同學互動變得更緊張，社交氛圍受影響。"
+        },
+        "source": "llm"
+      },
+      "applied": {
+        "stats": {
+          "favor": -3,
+          "quality": 4,
+          "stress": 2
+        },
+        "students": {
+          "han2": -12
+        }
+      },
+      "weekly_stress": 1,
+      "stats_after": {
+        "favor": 49,
+        "quality": 76,
+        "stress": 32
+      },
+      "followup_from": null,
+      "followup_scheduled": null,
+      "sources": {
+        "event": "llm",
+        "reaction": "llm",
+        "analysis": "llm"
+      }
+    },
+    {
+      "week": 7,
+      "template_id": "c_deadline_extend",
+      "title": "作業延期一個月",
+      "category": "course",
+      "category_label": "課程相關",
+      "speaker_id": "han",
+      "speaker_name": "陳柏翰",
+      "speaker_type": "求撈型",
+      "is_npc": false,
+      "background": "第7週作業難度提高，學生來求延期。陳柏翰是典型求撈型，最近在超商打工，成績常卡及格線附近。",
+      "dialogue": "教授拜託啦，這次作業真的太難了，可以延後一個月嗎？我真的就差一分欸。",
+      "choices": [
+        {
+          "id": 1,
+          "text": "抱歉，作業還是照原本的截止日交，不變。",
+          "stance": "principle"
+        },
+        {
+          "id": 2,
+          "text": "好啦，這次就延長到下週五交，別再找碴。",
+          "stance": "compromise"
+        },
+        {
+          "id": 3,
+          "text": "可以延長，但你要提交學習計畫與每週進度報告，下次也別再拖。",
+          "stance": "conditional"
+        },
+        {
+          "id": 4,
+          "text": "延長一個月？等你變成研究生再說啦，先把這週的從頭到尾搞懂再談延期。",
+          "stance": "humor"
+        }
+      ],
+      "choice_id": 3,
+      "choice_text": "可以延長，但你要提交學習計畫與每週進度報告，下次也別再拖。",
+      "stance": "conditional",
+      "stance_label": "有條件通融",
+      "reaction": "教授你人最好了，真的啦，我只差一分欸？這次我就好好來寫學習計畫，保證每週都交進度報告，這樣就行了啦。拜託啦，下次再拖就完蛋了，這次真的只差一分！",
+      "mood": "開心",
+      "analysis": {
+        "student_feeling": "真的只差一分，現在才感受到老師的好心多重要。",
+        "fairness": "如果直接照特例，其他同學會覺得沒規矩，公平性會被削弱。",
+        "workload": "要整理學習計畫與每週進度報告，工作量和壓力都往上拉。",
+        "inner_voice": "喂，這次算你走運，但下次我可能改口喊“先討論再延長”啦，笑不出來的時候就要看你們的進度袋。",
+        "followup": {
+          "will_happen": true,
+          "category": "social",
+          "hint": "可能引發其他學生也來請求或模仿，課堂互動和期望值上升，社交壓力變大。"
+        },
+        "source": "llm"
+      },
+      "applied": {
+        "stats": {
+          "favor": 1,
+          "quality": 1,
+          "stress": 3
+        },
+        "students": {
+          "han": 4
+        }
+      },
+      "weekly_stress": 1,
+      "stats_after": {
+        "favor": 50,
+        "quality": 77,
+        "stress": 36
+      },
+      "followup_from": null,
+      "followup_scheduled": {
+        "category": "social",
+        "hint": "可能引發其他學生也來請求或模仿，課堂互動和期望值上升，社交壓力變大。",
+        "due_week": 10,
+        "from_week": 7,
+        "from_title": "作業延期一個月"
+      },
+      "sources": {
+        "event": "llm",
+        "reaction": "llm",
+        "analysis": "llm"
+      }
+    },
+    {
+      "week": 8,
+      "template_id": "a_late",
+      "title": "又遲到的半小時",
+      "category": "attendance",
+      "category_label": "出席相關",
+      "speaker_id": "xuan",
+      "speaker_name": "吳宇軒",
+      "speaker_type": "時間管理失敗型",
+      "is_npc": false,
+      "background": "熱音社主唱，同時參加三個營隊籌備，作業常在凌晨交，這週再度遲到半小時撞椅，與前幾週的延遲情況呼應。",
+      "dialogue": "欸教授……我真的炸了，公車塞車，這半小時根本追不上。這週我就算了，能不能先讓我進教室，課後再補交？我發誓下週會準時。",
+      "choices": [
+        {
+          "id": 1,
+          "text": "抱歉，遲到就照規定處理，今天進教室也要走正常程序。",
+          "stance": "principle"
+        },
+        {
+          "id": 2,
+          "text": "可以進教室，但這週遲到就算進，作業照原定期限提交，別再拖。",
+          "stance": "compromise"
+        },
+        {
+          "id": 3,
+          "text": "可以進教室，但你必須交一份延遲原因的短報告，並在下週前補交。",
+          "stance": "conditional"
+        },
+        {
+          "id": 4,
+          "text": "又是椅子跟路人告白的日子嗎？行，先進教室，等會兒再看你要不要寫個遲到日誌",
+          "stance": "humor"
+        }
+      ],
+      "choice_id": 4,
+      "choice_text": "又是椅子跟路人告白的日子嗎？行，先進教室，等會兒再看你要不要寫個遲到日誌",
+      "stance": "humor",
+      "stance_label": "打哈哈",
+      "reaction": "欸教授……你這樣一說我整個人都被救回來了欸。先進教室，等會兒補交就好，杯香變成分數香我也不奢望，就當下週會準時，這次就先讓我進去學習下。",
+      "mood": "尷尬",
+      "analysis": {
+        "student_feeling": "他心裡想：先讓他進教室，課後補交就好，這次就算了，反正下週再說。",
+        "fairness": "對其他同學不公平，會讓人覺得可以用藉口換取特例，開了不好的先例。",
+        "workload": "教授的工作量再度增加，要補作業、安排行程與追蹤，壓力再升高。",
+        "inner_voice": "內心 OS：喂，這招像把椅子搬到舞台上演出，既救了他也拖累我，還好結局是他把自己的狀況說清楚了。",
+        "followup": {
+          "will_happen": true,
+          "category": "social",
+          "hint": "久而久之可能讓班上出現遲到頻率上升的社交現象，或引發同學間的微妙競爭與討論，影響課堂氛圍。"
+        },
+        "source": "llm"
+      },
+      "applied": {
+        "stats": {
+          "favor": 0,
+          "quality": -1,
+          "stress": -1
+        },
+        "students": {
+          "xuan": 1
+        }
+      },
+      "weekly_stress": 3,
+      "stats_after": {
+        "favor": 50,
+        "quality": 76,
+        "stress": 38
+      },
+      "followup_from": null,
+      "followup_scheduled": {
+        "category": "social",
+        "hint": "久而久之可能讓班上出現遲到頻率上升的社交現象，或引發同學間的微妙競爭與討論，影響課堂氛圍。",
+        "due_week": 10,
+        "from_week": 8,
+        "from_title": "又遲到的半小時"
+      },
+      "sources": {
+        "event": "llm",
+        "reaction": "llm",
+        "analysis": "llm"
+      }
+    },
+    {
+      "week": 9,
+      "template_id": "g_makeup_exam",
+      "title": "期中補考請求",
+      "category": "grade",
+      "category_label": "成績相關",
+      "speaker_id": "en",
+      "speaker_name": "李承恩",
+      "speaker_type": "神秘消失型",
+      "is_npc": false,
+      "background": "名字在名單上，實際上期中考沒參加。現在突然出現，想要補考。",
+      "dialogue": "教授好，我是有修這堂課的那個李承恩。那天鬧鐘沒響，期中考我沒去。可以補考嗎？",
+      "choices": [
+        {
+          "id": 1,
+          "text": "照規定走，補考要走正常程序。",
+          "stance": "principle"
+        },
+        {
+          "id": 2,
+          "text": "可以補考，安排時間就按你方便。",
+          "stance": "compromise"
+        },
+        {
+          "id": 3,
+          "text": "可以補考，但你得提供缺考原因與自習補充內容。",
+          "stance": "conditional"
+        },
+        {
+          "id": 4,
+          "text": "這件先交給系辦處理，看他們怎麼安排再回覆你。",
+          "stance": "delegate"
+        }
+      ],
+      "choice_id": 3,
+      "choice_text": "可以補考，但你得提供缺考原因與自習補充內容。",
+      "stance": "conditional",
+      "stance_label": "有條件通融",
+      "reaction": "喔…可以補考喔。那天鬧鐘沒響，怪自己。教授好，我是有修這堂課的那個李承恩。缺考原因跟自習補充內容就給你看。",
+      "mood": "尷尬",
+      "analysis": {
+        "student_feeling": "我心裡其實既被看重又有點愧疚，覺得自己不該依賴補考但又感謝有機會補救。",
+        "fairness": "這種特例容易讓其他同學覺得不公平，可能會開出不良的先例。",
+        "workload": "教授的工作量和壓力因此增加，得準備條件、審核與批改的成本拉高。",
+        "inner_voice": "內心OS：又不是我不給補考，但看來以後可能人人都要靠鬧鐘鬆動來救場。",
+        "followup": {
+          "will_happen": true,
+          "category": "social",
+          "hint": "學期後續可能出現同學之間的閒聊和比較，進而影響班級氛圍與彼此信任。"
+        },
+        "source": "llm"
+      },
+      "applied": {
+        "stats": {
+          "favor": 1,
+          "quality": 2,
+          "stress": 3
+        },
+        "students": {
+          "en": 2
+        }
+      },
+      "weekly_stress": 3,
+      "stats_after": {
+        "favor": 51,
+        "quality": 78,
+        "stress": 44
+      },
+      "followup_from": null,
+      "followup_scheduled": null,
+      "sources": {
+        "event": "llm",
+        "reaction": "llm",
+        "analysis": "llm"
+      }
+    },
+    {
+      "week": 10,
+      "template_id": "s_freeloader",
+      "title": "組員躺平風波",
+      "category": "social",
+      "category_label": "人際相關",
+      "speaker_id": "hao",
+      "speaker_name": "張家豪",
+      "speaker_type": "加簽大師型",
+      "is_npc": false,
+      "background": "本週專題報告前，組內一位成員長期不做事，影響進度。前幾週他也嘗試安撫與協調，但情況仍未改善，社交壓力開始在課堂上升高。",
+      "dialogue": "教授，這組裡有個人一直不出力，專題很難按時交。您看我誠意滿滿，能不能幫忙把他從組裡踢出去？我保證會把剩下的工作做完。",
+      "choices": [
+        {
+          "id": 1,
+          "text": "這種事得看規章，不能隨便把人踢出來，照流程處理。",
+          "stance": "principle"
+        },
+        {
+          "id": 2,
+          "text": "好，我同意讓你們再分工調整，但這件事會按課程規定走，必要時會介入調整成員。",
+          "stance": "compromise"
+        },
+        {
+          "id": 3,
+          "text": "可以，但你要提供具體分工與進度證明，且全組同意才算數。",
+          "stance": "conditional"
+        },
+        {
+          "id": 4,
+          "text": "我把事情交給助教和系辦處理，等他們提供可行的流程再說。",
+          "stance": "delegate"
+        }
+      ],
+      "choice_id": 2,
+      "choice_text": "好，我同意讓你們再分工調整，但這件事會按課程規定走，必要時會介入調整成員。",
+      "stance": "compromise",
+      "stance_label": "妥協答應",
+      "reaction": "教授，我懂你要守規矩，但你看我誠意滿滿，這次我就把剩下的工作全做完，能不能讓他留在組裡做個清楚的分工再補強？如果一定要踢，就先讓我替他把缺口補起來，我保證不再拖延！",
+      "mood": "無奈",
+      "analysis": {
+        "student_feeling": "我知道他老是拖延，但教授竟然這樣讓他留著，心裡覺得又安心又有點爽。",
+        "fairness": "對其他同學不公平，會讓人覺得走特例的路，制度好像被踩過線。",
+        "workload": "教授的工作量維持在妥協與介入調整的狀態，壓力稍微下降但事務性追蹤增多。",
+        "inner_voice": "終於，規矩也能被打個折扣，接下來我就用剩餘的力量把整個專題吃掉，拖延的人就交給我繳功課。",
+        "followup": {
+          "will_happen": true,
+          "category": "social",
+          "hint": "其餘組員可能因此失去信任，日後再遇到相似情況時也會要求更嚴格或出現反彈情緒。"
+        },
+        "source": "llm"
+      },
+      "applied": {
+        "stats": {
+          "favor": 4,
+          "quality": -5,
+          "stress": -2
+        },
+        "students": {
+          "hao": 13
+        }
+      },
+      "weekly_stress": 1,
+      "stats_after": {
+        "favor": 55,
+        "quality": 73,
+        "stress": 43
+      },
+      "followup_from": {
+        "category": "social",
+        "hint": "可能引發其他學生也來請求或模仿，課堂互動和期望值上升，社交壓力變大。",
+        "due_week": 10,
+        "from_week": 7,
+        "from_title": "作業延期一個月"
+      },
+      "followup_scheduled": {
+        "category": "social",
+        "hint": "其餘組員可能因此失去信任，日後再遇到相似情況時也會要求更嚴格或出現反彈情緒。",
+        "due_week": 13,
+        "from_week": 10,
+        "from_title": "組員躺平風波"
+      },
+      "sources": {
+        "event": "llm",
+        "reaction": "llm",
+        "analysis": "llm"
+      }
+    },
+    {
+      "week": 11,
+      "template_id": "s_appeal",
+      "title": "學生申訴風波再起",
+      "category": "social",
+      "category_label": "人際相關",
+      "speaker_id": "han2",
+      "speaker_name": "黃詩涵",
+      "speaker_type": "意見很多型",
+      "is_npc": false,
+      "background": "他已連續提出對評分與作業比重的意見，這週再以正式申訴的名義向教授表達不滿。班上最近遲到風波讓氛圍更緊繃，可能影響成績討論的情緒。",
+      "dialogue": "教授，我覺得這次的成績分配不太合理欸，我看過別課的評分方式也比較清楚。我是代表大家來問的，如果再不溝通，真的要去申訴了。",
+      "choices": [
+        {
+          "id": 1,
+          "text": "按照規定走，評分要有透明的流程，申訴也要走正式程序，先把問題提出再說。",
+          "stance": "principle"
+        },
+        {
+          "id": 2,
+          "text": "好，我們就按你們的評分標準再把流程走一遍，看看有沒有需要調整。",
+          "stance": "compromise"
+        },
+        {
+          "id": 3,
+          "text": "可以，但你要提供具體例證和對照，並接受評分回覆可能需要時間與調整結果。",
+          "stance": "conditional"
+        },
+        {
+          "id": 4,
+          "text": "我先把情況送到系辦，讓助教和教務部門來處理，看看是否有重新審核的空間。",
+          "stance": "delegate"
+        }
+      ],
+      "choice_id": 3,
+      "choice_text": "可以，但你要提供具體例證和對照，並接受評分回覆可能需要時間與調整結果。",
+      "stance": "conditional",
+      "stance_label": "有條件通融",
+      "reaction": "教授回覆要提供具體例證和對照，可能要時間。等於我先準備材料，這次真的不能光說理，得拿實例比對。之前就說了，別的課都……這樣不公平就變成遊戲規則外的 loophole，我已經講過要按規定走，現在要看你們要怎麼證明，真的很麻煩，但我會整理好再跟班上溝通。",
+      "mood": "不爽",
+      "analysis": {
+        "student_feeling": "我心裡有點被看見，但也覺得要更忙把證據準好。",
+        "fairness": "不讓特例通過，制度走完流程才算公平，避免變成有人可以任意爭取。",
+        "workload": "教授要花更多時間整理證據、對照與回覆，工作量爆增。",
+        "inner_voice": "OS：這不是授課這麼簡單的事，像是要我去當偵探兼文書。",
+        "followup": {
+          "will_happen": true,
+          "category": "social",
+          "hint": "學生們可能會團體討論或再度集結，要求把同類課程的評分規範公開對照。"
+        },
+        "source": "llm"
+      },
+      "applied": {
+        "stats": {
+          "favor": 2,
+          "quality": 1,
+          "stress": 4
+        },
+        "students": {
+          "han2": 8
+        }
+      },
+      "weekly_stress": 1,
+      "stats_after": {
+        "favor": 57,
+        "quality": 74,
+        "stress": 48
+      },
+      "followup_from": {
+        "category": "social",
+        "hint": "久而久之可能讓班上出現遲到頻率上升的社交現象，或引發同學間的微妙競爭與討論，影響課堂氛圍。",
+        "due_week": 10,
+        "from_week": 8,
+        "from_title": "又遲到的半小時"
+      },
+      "followup_scheduled": null,
+      "sources": {
+        "event": "llm",
+        "reaction": "llm",
+        "analysis": "llm"
+      }
+    },
+    {
+      "week": 12,
+      "template_id": "a_absent",
+      "title": "缺席超過三分之一",
+      "category": "attendance",
+      "category_label": "出席相關",
+      "speaker_id": "xuan",
+      "speaker_name": "吳宇軒",
+      "speaker_type": "時間管理失敗型",
+      "is_npc": false,
+      "background": "他最近熱音社、營隊排得滿滿，課堂出席越來越不穩，現在已經超過三分之一缺席。照規定可能扣考。",
+      "dialogue": "欸教授……我這週真的炸了，通勤又塞車，課都沒到，這禮拜會補交作業但缺席就算了吧。我真的會把進度拉回來，這次先給我個機會。欸教授……我發誓下次不會再這樣拖了。",
+      "choices": [
+        {
+          "id": 1,
+          "text": "照規定走，缺席就扣分，這次不能破例。",
+          "stance": "principle"
+        },
+        {
+          "id": 2,
+          "text": "好啦，這次就先讓你補交，但扣分照規定算，下週一定要準時。",
+          "stance": "compromise"
+        },
+        {
+          "id": 3,
+          "text": "可以補交，但你需要提交一份缺席自評和改進計畫，並且從下週起連續四週到課。",
+          "stance": "conditional"
+        },
+        {
+          "id": 4,
+          "text": "我先把情況交給系辦看要不要作特殊處理，等他們回覆再跟你說",
+          "stance": "delegate"
+        }
+      ],
+      "choice_id": 2,
+      "choice_text": "好啦，這次就先讓你補交，但扣分照規定算，下週一定要準時。",
+      "stance": "compromise",
+      "stance_label": "妥協答應",
+      "reaction": "欸教授……你這樣一說，我整個人都被救回來了欸。先補交就好，扣分照規定算下去，下週一定要準時啊，我真的會把進度拉回來，這次就算勉強把缺席補帳吧。",
+      "mood": "無奈",
+      "analysis": {
+        "student_feeling": "被救回來的感覺很爽，但心裡也在想下次會不會又被抓到。",
+        "fairness": "對其他同學不公平，像是開了特例的漏洞，若再有人出現同樣請求就會造成風聲四起。",
+        "workload": "我要一直被動處理現場紀律，壓力會再升高，管理成本提高。",
+        "inner_voice": "內心OS：這招有效但別太頻繁，要是不然大家都來找特例，我就怕變成任務分派機器人。",
+        "followup": {
+          "will_happen": true,
+          "category": "attendance",
+          "hint": "缺席的容忍度提高，未來可能這週都請假或遲到的人數上升，影響出席率與課堂參與。"
+        },
+        "source": "llm"
+      },
+      "applied": {
+        "stats": {
+          "favor": 2,
+          "quality": -3,
+          "stress": -2
+        },
+        "students": {
+          "xuan": 10,
+          "qing": -3,
+          "han2": -3
+        }
+      },
+      "weekly_stress": 1,
+      "stats_after": {
+        "favor": 59,
+        "quality": 71,
+        "stress": 47
+      },
+      "followup_from": null,
+      "followup_scheduled": {
+        "category": "attendance",
+        "hint": "缺席的容忍度提高，未來可能這週都請假或遲到的人數上升，影響出席率與課堂參與。",
+        "due_week": 15,
+        "from_week": 12,
+        "from_title": "缺席超過三分之一"
+      },
+      "sources": {
+        "event": "llm",
+        "reaction": "llm",
+        "analysis": "llm"
+      }
+    },
+    {
+      "week": 13,
+      "template_id": "ad_office_notice",
+      "title": "系辦催促教綱成績",
+      "category": "admin",
+      "category_label": "行政相關",
+      "speaker_id": "office",
+      "speaker_name": "系辦王姐",
+      "speaker_type": "系辦助理",
+      "is_npc": true,
+      "background": "第9～12週系辦頻繁干預，這週再催促成績與教學大綱新版的提交與公告。王姐最近就像前幾週一樣，話很快但很實際。",
+      "dialogue": "老師，系辦說今天要把教學大綱新版本跟成績表提早交出來，這個你要配合一下喔。這次也不是第一次了，能不能跟上次一樣，趕快跟學生溝通一下？",
+      "choices": [
+        {
+          "id": 1,
+          "text": "這種事還是照流程走，成績和教綱都不能臨時改動。",
+          "stance": "principle"
+        },
+        {
+          "id": 2,
+          "text": "好啦，我就照他們說的，先把新版本和成績按時提交。",
+          "stance": "compromise"
+        },
+        {
+          "id": 3,
+          "text": "可以，但要你把最近的學生詢問與修改紀錄整理給我，再一起發通知。",
+          "stance": "conditional"
+        },
+        {
+          "id": 4,
+          "text": "這件交給系辦和助教處理，通知學生並排定新的截止日期。",
+          "stance": "delegate"
+        }
+      ],
+      "choice_id": 2,
+      "choice_text": "好啦，我就照他們說的，先把新版本和成績按時提交。",
+      "stance": "compromise",
+      "stance_label": "妥協答應",
+      "reaction": "老師，這次就照你們說的先交啦，不過你看，成績單等同於課程表的敏感區，萬一學生問到哪裡找新版大綱就麻煩了，等我排好路徑再告訴你。你若真的被問到底，我再幫你給學生看清楚改動，先這樣。",
+      "mood": "無奈",
+      "analysis": {
+        "student_feeling": "心裡其實被推著走，怕被貼標籤但又想省事。",
+        "fairness": "這樣做對其他學生不公平，留下一個先例，讓人覺得規定成了可被踩的底線。",
+        "workload": "工作量看起來沒變，但要處理學生質詢和路徑審核，壓力升高。",
+        "inner_voice": "OS: 先照規定交就好，反正以後誰還要問我是怎麼交的？",
+        "followup": {
+          "will_happen": true,
+          "category": "social",
+          "hint": "學生會問為何能提前交、為何改動不透明，課堂之外出現議論，可能引發信任危機與小型風波。"
+        },
+        "source": "llm"
+      },
+      "applied": {
+        "stats": {
+          "favor": 2,
+          "quality": -4,
+          "stress": -3
+        },
+        "students": {}
+      },
+      "weekly_stress": 1,
+      "stats_after": {
+        "favor": 61,
+        "quality": 67,
+        "stress": 45
+      },
+      "followup_from": null,
+      "followup_scheduled": null,
+      "sources": {
+        "event": "llm",
+        "reaction": "llm",
+        "analysis": "llm"
+      }
+    },
+    {
+      "week": 14,
+      "template_id": "g_extra_credit",
+      "title": "期末加分商機",
+      "category": "grade",
+      "category_label": "成績相關",
+      "speaker_id": "hao",
+      "speaker_name": "張家豪",
+      "speaker_type": "加簽大師型",
+      "is_npc": false,
+      "background": "他最近在前幾週的風波中已多次妥協，現在期末將至，卻又想再找機會多拿分，像在談條件。",
+      "dialogue": "教授，我真的很認真，這門課我不能再失手。能不能給我一個加分作業的機會？什麼題目都行，我會全力投入。上週你說過規矩要照原則走，我懂，但我真的很需要這一分。",
+      "choices": [
+        {
+          "id": 1,
+          "text": "不行，加分作業不能破例，照規定走。",
+          "stance": "principle"
+        },
+        {
+          "id": 2,
+          "text": "好，我給你一個可執行的加分作業，你按時提交就算。",
+          "stance": "compromise"
+        },
+        {
+          "id": 3,
+          "text": "可以，但你必須完成額外任務或自評，成績再看你完成度。",
+          "stance": "conditional"
+        },
+        {
+          "id": 4,
+          "text": "加分啊？你是不是打算用誠意直接刷分？先把作業做出來再說吧，別光講誠意。",
+          "stance": "humor"
+        }
+      ],
+      "choice_id": 2,
+      "choice_text": "好，我給你一個可執行的加分作業，你按時提交就算。",
+      "stance": "compromise",
+      "stance_label": "妥協答應",
+      "reaction": "教授你這次真的心軟？好啦我就按你說的先交，等過了我再找你講下一個加分機會，這次就當作把結尾的關卡過了。上週我還跟組長說要把事情都定下來，這下有機會補強，真的感覺有點尷尬但也很開心，謝謝教授！",
+      "mood": "開心",
+      "analysis": {
+        "student_feeling": "他心裡想：這分一定要拿，靠教授的好心情就能把結局走完。",
+        "fairness": "對其他同學不公平，容易讓人覺得有特例、開後門。",
+        "workload": "教授未來會被更多特例牽動，工作量和壓力再升級。",
+        "inner_voice": "OS：這波結局好像要靠走捷徑，下一次可不能再被你發現漏洞，嗶嗶嗶，心裡酸又想笑。",
+        "followup": {
+          "will_happen": true,
+          "category": "social",
+          "hint": "課堂上可能出現更多要加分的請求，或張家豪提出下一個條件，影響同學間的互信與課堂氛圍。"
+        },
+        "source": "llm"
+      },
+      "applied": {
+        "stats": {
+          "favor": 3,
+          "quality": -8,
+          "stress": -2
+        },
+        "students": {
+          "hao": 15,
+          "qing": -3,
+          "han2": -3
+        }
+      },
+      "weekly_stress": 1,
+      "stats_after": {
+        "favor": 64,
+        "quality": 59,
+        "stress": 44
+      },
+      "followup_from": null,
+      "followup_scheduled": null,
+      "sources": {
+        "event": "llm",
+        "reaction": "llm",
+        "analysis": "llm"
+      }
+    },
+    {
+      "week": 15,
+      "template_id": "sp_ghost_appears",
+      "title": "神秘生現身第一排",
+      "category": "special",
+      "category_label": "特殊事件",
+      "speaker_id": "en",
+      "speaker_name": "李承恩",
+      "speaker_type": "神秘消失型",
+      "is_npc": false,
+      "background": "一整學期幾乎沒出現，現在突然出現在教室第一排，名字在點名單上卻很少被認出。他常說話短、平淡，偶爾扯出一句笑話，最近被傳說他同時在做新創。",
+      "dialogue": "喔教授好，我是那個有修這堂課的李承恩。那天我沒出席，現在期末要補簽到或補考可以嗎？",
+      "choices": [
+        {
+          "id": 1,
+          "text": "抱歉，照規定走，缺席要有正式申請與合理原因，不能臨時通融。",
+          "stance": "principle"
+        },
+        {
+          "id": 2,
+          "text": "可以的，這次就算通融，讓你補考或補簽到吧。",
+          "stance": "compromise"
+        },
+        {
+          "id": 3,
+          "text": "可以，但你得提供缺考原因與自習補充內容，並在下一次課上交出材料。",
+          "stance": "conditional"
+        },
+        {
+          "id": 4,
+          "text": "你終於現身了，是要先說清楚期末考範圍還是先上課補簽到呢？",
+          "stance": "humor"
+        }
+      ],
+      "choice_id": 4,
+      "choice_text": "你終於現身了，是要先說清楚期末考範圍還是先上課補簽到呢？",
+      "stance": "humor",
+      "stance_label": "打哈哈",
+      "reaction": "喔…可以先說清楚是期末範圍還是先補簽到？我都聽到第一排了，你們這樣拖也太慢了吧。不過反正我就照你們說的處理，期末範圍先講清楚再補，免得我回去又要自己補自習內容。",
+      "mood": "尷尬",
+      "analysis": {
+        "student_feeling": "他心裡想：反正我就是要補簽到或補考，看看你們要怎麼拖拖拉拉地安排。",
+        "fairness": "對其他同學不公平，開先例容易讓制度失去可信度。",
+        "workload": "教授的工作量和壓力會再增加，還要重複整理前面的補簽情況。",
+        "inner_voice": "內心OS：這招不錯，拖久就能逼出結論，笑著收尾吧。",
+        "followup": {
+          "will_happen": true,
+          "category": "social",
+          "hint": "同學間口碑議論增多，班級氣氛可能因為這種放鬆處理而變得微妙，影響未來的互動。"
+        },
+        "source": "llm"
+      },
+      "applied": {
+        "stats": {
+          "favor": 0,
+          "quality": -1,
+          "stress": -1
+        },
+        "students": {}
+      },
+      "weekly_stress": 1,
+      "stats_after": {
+        "favor": 64,
+        "quality": 58,
+        "stress": 44
+      },
+      "followup_from": null,
+      "followup_scheduled": null,
+      "sources": {
+        "event": "llm",
+        "reaction": "llm",
+        "analysis": "llm"
+      }
+    },
+    {
+      "week": 16,
+      "template_id": "g_one_point",
+      "title": "只差一分的煎熬",
+      "category": "grade",
+      "category_label": "成績相關",
+      "speaker_id": "han",
+      "speaker_name": "陳柏翰",
+      "speaker_type": "求撈型",
+      "is_npc": false,
+      "background": "期末將至，成績已出，陳柏翰再度跑去研究室找教授，聲稱只差一分就及格。上週他還提到自己真的只是差一點。",
+      "dialogue": "教授拜託啦，這次真的只差一分欸，我最近真的努力寫完作業和進度報告，能不能再幫我看一下成績？拜託啦！",
+      "choices": [
+        {
+          "id": 1,
+          "text": "抱歉，照規定走，不能破例。",
+          "stance": "principle"
+        },
+        {
+          "id": 2,
+          "text": "好啦，這次就幫你把分數拉高一點。",
+          "stance": "compromise"
+        },
+        {
+          "id": 3,
+          "text": "可以沒問題，但你得提交學習計畫和每週進度報告，且下週再有類似情況就不行。",
+          "stance": "conditional"
+        },
+        {
+          "id": 4,
+          "text": "哈哈，這次就讓你先踩到一點肉，等成績單下來再看還有沒有別的機會吧。",
+          "stance": "humor"
+        }
+      ],
+      "choice_id": 2,
+      "choice_text": "好啦，這次就幫你把分數拉高一點。",
+      "stance": "compromise",
+      "stance_label": "妥協答應",
+      "reaction": "教授你人最好了，真的啦，我真的只差一分欸，這次終於能過啦，謝啦謝啦！不過下次再拖就完蛋了，拜託啦，我這禮拜就把成績拉高，真的只差一分！",
+      "mood": "開心",
+      "analysis": {
+        "student_feeling": "真的只差一分就過啦，心情有點興奮又有點緊張。",
+        "fairness": "其他同學會覺得不公，像被開了先例，制度才算公正。",
+        "workload": "教授的工作量和壓力增加，必須處理額外請求與風險評估。",
+        "inner_voice": "內心OS：這次只是臨時救急，下次會不會變成習慣？",
+        "followup": {
+          "will_happen": true,
+          "category": "admin",
+          "hint": "可能引發制度層面的討論，學生對流程的信任度下降，接著出現更多成績爭議與行政流程的壓力。"
+        },
+        "source": "llm"
+      },
+      "applied": {
+        "stats": {
+          "favor": 3,
+          "quality": -8,
+          "stress": -2
+        },
+        "students": {
+          "han": 15,
+          "qing": -3,
+          "han2": -3
+        }
+      },
+      "weekly_stress": 3,
+      "stats_after": {
+        "favor": 67,
+        "quality": 50,
+        "stress": 45
+      },
+      "followup_from": null,
+      "followup_scheduled": null,
+      "sources": {
+        "event": "llm",
+        "reaction": "llm",
+        "analysis": "llm"
+      }
+    },
+    {
+      "week": 17,
+      "template_id": "a_forgot_signin",
+      "title": "忘記簽到補登",
+      "category": "attendance",
+      "category_label": "出席相關",
+      "speaker_id": "xuan",
+      "speaker_name": "吳宇軒",
+      "speaker_type": "時間管理失敗型",
+      "is_npc": false,
+      "background": "這週末期末考雖然逼近，但他這週真的忙到炸，課都到但忘了簽到，想這週補登記。之前他已多次請求延交與補交，這次是以出勤為主的補登需求。",
+      "dialogue": "欸教授……我真的炸了，我這週真的都有來，上課都在聽講，只是忘了簽到可以補登記嗎？如果要補登，之後我一定都記得簽到。",
+      "choices": [
+        {
+          "id": 1,
+          "text": "照規定，必須補簽到才能算出席喔。",
+          "stance": "principle"
+        },
+        {
+          "id": 2,
+          "text": "好啦，這次就讓你補簽到，算在這週出席裡。記得下週準時簽到。",
+          "stance": "compromise"
+        },
+        {
+          "id": 3,
+          "text": "先補簽到，另外從下週起你要每天提交一次簡短的簽到確認給我。",
+          "stance": "conditional"
+        },
+        {
+          "id": 4,
+          "text": "你這個時間管理，差點跟期末考一起跑到下學期去了，先簽到再說吧。",
+          "stance": "humor"
+        }
+      ],
+      "choice_id": 2,
+      "choice_text": "好啦，這次就讓你補簽到，算在這週出席裡。記得下週準時簽到。",
+      "stance": "compromise",
+      "stance_label": "妥協答應",
+      "reaction": "欸教授……這次真的有在聽講，然後也有來，簽到就當補登算進來，下一週我一定都記得簽到，真的會加把勁，謝謝你。",
+      "mood": "鬆一口氣",
+      "analysis": {
+        "student_feeling": "我真的有在聽講，但簽到卡住，有點感動也有點緊張說下週會準時。",
+        "fairness": "對其他同學不公平，容易被視為開先例，會讓人懷疑制度的公信力。",
+        "workload": "教授的工作負荷短期略降，但日後得處理更多例外與紀錄管理的麻煩。",
+        "inner_voice": "哈，這次算了，省事但我心裡想：別再讓制度變成校園特權的溫室。笑臉也要留著好用。",
+        "followup": {
+          "will_happen": true,
+          "category": "social",
+          "hint": "學生之間可能因補登事件互相比較，加深上課互動的複雜度與社交壓力。"
+        },
+        "source": "llm"
+      },
+      "applied": {
+        "stats": {
+          "favor": 2,
+          "quality": -3,
+          "stress": -2
+        },
+        "students": {
+          "xuan": 10,
+          "qing": -3,
+          "han2": -3
+        }
+      },
+      "weekly_stress": 3,
+      "stats_after": {
+        "favor": 69,
+        "quality": 47,
+        "stress": 46
+      },
+      "followup_from": null,
+      "followup_scheduled": null,
+      "sources": {
+        "event": "llm",
+        "reaction": "llm",
+        "analysis": "llm"
+      }
+    },
+    {
+      "week": 18,
+      "template_id": "sp_evaluation",
+      "title": "期中評教出爐",
+      "category": "special",
+      "category_label": "特殊事件",
+      "speaker_id": "ta",
+      "speaker_name": "助教小周",
+      "speaker_type": "課程助教",
+      "is_npc": true,
+      "background": "助教拿著期中教學評量表來研究室，說明學生對授課節奏和嚴格度的回饋。不少人覺得講課速度偏快、互動不足，影響學習動機。",
+      "dialogue": "老師……期中評教結果出爐，我先說結論：有學生說你講得太快，也有人說你太嚴格。若能放慢節奏，可能壓力會少點，我快撐不住了。",
+      "choices": [
+        {
+          "id": 1,
+          "text": "照規定走，評量就照原本標準來，不能隨便改。",
+          "stance": "principle"
+        },
+        {
+          "id": 2,
+          "text": "好啦，我就慢一點講，看看學生反應，再調整速度。",
+          "stance": "compromise"
+        },
+        {
+          "id": 3,
+          "text": "可以放慢，但要你整理可接受的練習題，並提出清楚的時間表，讓課程能追上進度。",
+          "stance": "conditional"
+        },
+        {
+          "id": 4,
+          "text": "這件交給系辦或教學發展組處理，等通知再說，我不想自己決定全部細節。",
+          "stance": "delegate"
+        }
+      ],
+      "choice_id": 3,
+      "choice_text": "可以放慢，但要你整理可接受的練習題，並提出清楚的時間表，讓課程能追上進度。",
+      "stance": "conditional",
+      "stance_label": "有條件通融",
+      "reaction": "老師……你這樣講，我快要崩潰邊緣都還要追上進度。先說結論：放慢節奏好，但你要給我可用的練習題和時間表，讓我真的能用出成效，否則我就算真放慢也追不上。之前上次課被你打回票的時候，我就知道你會這樣說，但還是得靠你撐著。",
+      "mood": "無奈",
+      "analysis": {
+        "student_feeling": "放慢節奏是好，但我真的要出可用練習題和時間表，心裡焦慮又有點無力。",
+        "fairness": "對其他同學可能不公平，像是給特例，制度會變成靠人情而不是規則在運作。",
+        "workload": "需要額外整理練習題與時間表，工作量再度增加，壓力也跟著提高。",
+        "inner_voice": "哭笑不得的OS：我只想要一個月有三十小時，這課題怎麼越拖越複雜！",
+        "followup": {
+          "will_happen": true,
+          "category": "social",
+          "hint": "學生間開始議論、分化暴露，可能出現社群壓力與口碑變化，課堂氛圍變得更敏感。"
+        },
+        "source": "llm"
+      },
+      "applied": {
+        "stats": {
+          "favor": 2,
+          "quality": 1,
+          "stress": 3
+        },
+        "students": {}
+      },
+      "weekly_stress": 3,
+      "stats_after": {
+        "favor": 71,
+        "quality": 48,
+        "stress": 52
+      },
+      "followup_from": null,
+      "followup_scheduled": null,
+      "sources": {
+        "event": "llm",
+        "reaction": "llm",
+        "analysis": "llm"
+      }
+    }
+  ],
+  "current_event": null,
+  "last_result": {
+    "week": 18,
+    "template_id": "sp_evaluation",
+    "title": "期中評教出爐",
+    "category": "special",
+    "category_label": "特殊事件",
+    "speaker_id": "ta",
+    "speaker_name": "助教小周",
+    "speaker_type": "課程助教",
+    "is_npc": true,
+    "background": "助教拿著期中教學評量表來研究室，說明學生對授課節奏和嚴格度的回饋。不少人覺得講課速度偏快、互動不足，影響學習動機。",
+    "dialogue": "老師……期中評教結果出爐，我先說結論：有學生說你講得太快，也有人說你太嚴格。若能放慢節奏，可能壓力會少點，我快撐不住了。",
+    "choices": [
+      {
+        "id": 1,
+        "text": "照規定走，評量就照原本標準來，不能隨便改。",
+        "stance": "principle"
+      },
+      {
+        "id": 2,
+        "text": "好啦，我就慢一點講，看看學生反應，再調整速度。",
+        "stance": "compromise"
+      },
+      {
+        "id": 3,
+        "text": "可以放慢，但要你整理可接受的練習題，並提出清楚的時間表，讓課程能追上進度。",
+        "stance": "conditional"
+      },
+      {
+        "id": 4,
+        "text": "這件交給系辦或教學發展組處理，等通知再說，我不想自己決定全部細節。",
+        "stance": "delegate"
+      }
+    ],
+    "choice_id": 3,
+    "choice_text": "可以放慢，但要你整理可接受的練習題，並提出清楚的時間表，讓課程能追上進度。",
+    "stance": "conditional",
+    "stance_label": "有條件通融",
+    "reaction": "老師……你這樣講，我快要崩潰邊緣都還要追上進度。先說結論：放慢節奏好，但你要給我可用的練習題和時間表，讓我真的能用出成效，否則我就算真放慢也追不上。之前上次課被你打回票的時候，我就知道你會這樣說，但還是得靠你撐著。",
+    "mood": "無奈",
+    "analysis": {
+      "student_feeling": "放慢節奏是好，但我真的要出可用練習題和時間表，心裡焦慮又有點無力。",
+      "fairness": "對其他同學可能不公平，像是給特例，制度會變成靠人情而不是規則在運作。",
+      "workload": "需要額外整理練習題與時間表，工作量再度增加，壓力也跟著提高。",
+      "inner_voice": "哭笑不得的OS：我只想要一個月有三十小時，這課題怎麼越拖越複雜！",
+      "followup": {
+        "will_happen": true,
+        "category": "social",
+        "hint": "學生間開始議論、分化暴露，可能出現社群壓力與口碑變化，課堂氛圍變得更敏感。"
+      },
+      "source": "llm"
+    },
+    "applied": {
+      "stats": {
+        "favor": 2,
+        "quality": 1,
+        "stress": 3
+      },
+      "students": {}
+    },
+    "weekly_stress": 3,
+    "stats_after": {
+      "favor": 71,
+      "quality": 48,
+      "stress": 52
+    },
+    "followup_from": null,
+    "followup_scheduled": null,
+    "sources": {
+      "event": "llm",
+      "reaction": "llm",
+      "analysis": "llm"
+    }
+  },
+  "used_templates": [
+    "c_add_course",
+    "ad_room_change",
+    "s_solo_group",
+    "sp_drink",
+    "ad_meeting",
+    "s_classmate_complaint",
+    "c_deadline_extend",
+    "a_late",
+    "g_makeup_exam",
+    "s_freeloader",
+    "s_appeal",
+    "a_absent",
+    "ad_office_notice",
+    "g_extra_credit",
+    "sp_ghost_appears",
+    "g_one_point",
+    "a_forgot_signin",
+    "sp_evaluation"
+  ],
+  "followups": [
+    {
+      "category": "social",
+      "hint": "其餘組員可能因此失去信任，日後再遇到相似情況時也會要求更嚴格或出現反彈情緒。",
+      "due_week": 13,
+      "from_week": 10,
+      "from_title": "組員躺平風波"
+    },
+    {
+      "category": "attendance",
+      "hint": "缺席的容忍度提高，未來可能這週都請假或遲到的人數上升，影響出席率與課堂參與。",
+      "due_week": 15,
+      "from_week": 12,
+      "from_title": "缺席超過三分之一"
+    }
+  ],
+  "precedents": 7,
+  "ended": true,
+  "ending": {
+    "key": "normal",
+    "title": "撐過這學期了！",
+    "text": "有笑有淚，有妥協也有堅持，你平安撐過了這學期。",
+    "special": false
+  },
+  "review": {
+    "professor_comment": "這學期你算是走過一條不太好走的路。第1週你對張家豪的加簽堅持原則，後來又在第2週配合教室改動、到第5、11週系辦的變動，讓課程不至於崩盤。第4週你用打哈哈緩和吳宇軒的延期，又在第9週給李承恩補考機會，感覺你開始慢慢讓步但還是有底線。到了第14週你終於讓步給張家豪一條可執行的加分作業，這個決定像把結尾的關卡打通一樣重要。整體看，你在到後半段逐漸用妥協換取課程穩定，同時也讓學生感受到你是有原則的人。就這樣，期末的結果也算平穩落地，哪怕壓力還是有點上頭。",
+    "decision_pattern": "前半期你比較堅持、遇到問題就硬碰硬；到中後段開始出現「交給制度」或「有條件通融」的選項，逐漸用妥協換取事務的順利推進，期末的加分方案就是最明顯的轉折。整體趨勢是從硬著陸到較為靈活地處理突發狀況。",
+    "most_used_style": "你最常用的處理方式是妥協答應與有條件通融，前半讓步多，後半在關鍵點再把原則拿回來。",
+    "principle_vs_compromise": "整學期你較偏向讓步，但在第1週的張家豪加簽與第6週的補交規定等情況，仍然維持原則；到了第14週為了結束拉長期的爭執，你選擇提供一個可執行的加分作業，算是把原則和妥協做了一次有效的折中。",
+    "favorite_student": {
+      "name": "吳宇軒",
+      "reason": "他雖然時間管理失敗型，但對你的課程投入很真，遇到困難你用打哈哈化解，還是會真的回頭補交，72 的好感度也證明你讓他感到被看見。"
+    },
+    "least_favorite_student": {
+      "name": "黃詩涵",
+      "reason": "意見很多、常質疑規定，雖然她推動你依規定走，但她的頻繁抱怨和不爽讓你感到壓力特別大，期末好感度最低。"
+    },
+    "biggest_decision": {
+      "week": 14,
+      "reason": "在期末讓張家豪有一個可執行的加分作業，這個決定直接影響了他最後的成績走向，也間接影響整體班級的成績分佈，算是本季最具決定性的轉折。"
+    },
+    "memorable_moments": [
+      "第1週你硬是拒絕讓張家豪留名額，卻在第14週給他可執行的加分作業，天差地別的兩端成長很戲劇化。",
+      "第4週你打哈哈讓吳宇軒先把杯香放一邊、出的多補交，之後他又真的補上進度。",
+      "第14週你終於讓步給張家豪一個可執行的作業，像結尾開了個小尾燈。"
+    ],
+    "student_evaluations": [
+      {
+        "name": "林筱晴",
+        "comment": "教授你真的很直，我們自己組合比較公平，期中前就讓我自己一組，有感覺你在意大家的公平與透明。"
+      },
+      {
+        "name": "陳柏翰",
+        "comment": "教授你人超好，作業延期雖然少，但你也有嚴格要求，我會乖乖照學習計畫交進度。"
+      },
+      {
+        "name": "張家豪",
+        "comment": "教授你真心軟下來，從最開始的名額到後來的加分，我都知道你是在為課程負責，下學期要繼續開課別走。"
+      },
+      {
+        "name": "吳宇軒",
+        "comment": "教授你人好到爆，遇到堵點你用打哈哈把我救回來，期末前的缺席和遲到也被你慢慢拉回來，謝啦。"
+      },
+      {
+        "name": "黃詩涵",
+        "comment": "我就說要靠規定走，還是得看你怎麼談判，期末我會再觀察你怎麼處理評分的對照材料。"
+      },
+      {
+        "name": "李承恩",
+        "comment": "教授你真的很和善，雖然有時候拖，但能補考補簽到都給我，這門課算是讓我有機會補救，謝啦。"
+      }
+    ],
+    "nickname": "加簽小霸王與時間管理失敗型的克星",
+    "source": "llm",
+    "title": "平凡但盡責的教授",
+    "stats": {
+      "counts": {
+        "堅持原則": 2,
+        "妥協答應": 7,
+        "有條件通融": 5,
+        "交給制度": 1,
+        "打哈哈": 3
+      },
+      "compromise_rate": 39,
+      "principle_rate": 11,
+      "most_used": "妥協答應",
+      "student_favor": {
+        "林筱晴": 45,
+        "陳柏翰": 69,
+        "張家豪": 70,
+        "吳宇軒": 72,
+        "黃詩涵": 35,
+        "李承恩": 52
+      },
+      "major_events": [
+        {
+          "week": 14,
+          "title": "期末加分商機",
+          "speaker": "張家豪",
+          "choice": "好，我給你一個可執行的加分作業，你按時提交就算。",
+          "impact": 34
+        },
+        {
+          "week": 16,
+          "title": "只差一分的煎熬",
+          "speaker": "陳柏翰",
+          "choice": "好啦，這次就幫你把分數拉高一點。",
+          "impact": 34
+        },
+        {
+          "week": 10,
+          "title": "組員躺平風波",
+          "speaker": "張家豪",
+          "choice": "好，我同意讓你們再分工調整，但這件事會按課程規定走，必要時會介入調整成員。",
+          "impact": 24
+        }
+      ]
+    }
+  },
+  "llm_failures": 0
+}

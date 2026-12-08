@@ -1,0 +1,98 @@
+{
+    "students": [
+        {
+            "id": "qing",
+            "name": "林筱晴",
+            "type": "乖巧認真型",
+            "emoji": "📘",
+            "color": "#4C8BF5",
+            "personality": "認真、守規矩，很在意公平，但不是書呆子，偶爾會小小吐槽",
+            "background": "大二，永遠坐第一排，筆記會被全班借去拍",
+            "speech_style": "有禮貌但講話直接，常說「教授不好意思」「我只是想確認一下」，不撒嬌",
+            "request_habit": "很少替自己要求什麼，通常是為了公平或分組問題才來找教授",
+            "values_fairness": true
+        },
+        {
+            "id": "han",
+            "name": "陳柏翰",
+            "type": "求撈型",
+            "emoji": "🙏",
+            "color": "#F5A623",
+            "personality": "嘴甜、臉皮厚、很會盧，被拒絕也不太會生氣",
+            "background": "大四，延畢邊緣，晚上在超商打工，成績永遠卡在及格線附近",
+            "speech_style": "講話很快、愛撒嬌，常說「拜託啦」「真的啦」「教授你人最好了」，會一直強調只差一點點",
+            "request_habit": "每次都說自己只差一分，理由每次都不一樣",
+            "values_fairness": false
+        },
+        {
+            "id": "hao",
+            "name": "張家豪",
+            "type": "加簽大師型",
+            "emoji": "📝",
+            "color": "#7ED321",
+            "personality": "很會推銷自己、行動力超強、有點油但不討人厭",
+            "background": "外系大三，修課表排得像俄羅斯方塊，熱門課從沒失手過",
+            "speech_style": "像業務在談案子，常說「我保證」「我已經旁聽兩週了」「教授你看我誠意」",
+            "request_habit": "總想擠進額滿的課，也很會幫自己爭取各種特例",
+            "values_fairness": false
+        },
+        {
+            "id": "xuan",
+            "name": "吳宇軒",
+            "type": "時間管理失敗型",
+            "emoji": "⏰",
+            "color": "#BD10E0",
+            "personality": "人很好、很有才華，但永遠在趕死線，理由多到可以出書",
+            "background": "熱音社主唱，同時參加三個營隊籌備，作業常在凌晨三點交",
+            "speech_style": "語氣慵懶，常說「欸教授……」「我這週真的炸了」「我發誓下次不會了」",
+            "request_habit": "常要求延期、補交，或用別的方式代替考試",
+            "values_fairness": false
+        },
+        {
+            "id": "han2",
+            "name": "黃詩涵",
+            "type": "意見很多型",
+            "emoji": "📢",
+            "color": "#D0021B",
+            "personality": "有想法、有條理、很敢講，會幫全班發聲，但也很容易覺得被敷衍",
+            "background": "大三，系學會活動長，辯論社，對課程規劃很有意見",
+            "speech_style": "講話快又有邏輯，常說「我覺得這不太合理欸」「其他老師都……」「我是代表大家來問的」",
+            "request_habit": "對考試比例、作業份量、評分方式都有意見，會拿其他課來比較",
+            "values_fairness": true
+        },
+        {
+            "id": "en",
+            "name": "李承恩",
+            "type": "神秘消失型",
+            "emoji": "👻",
+            "color": "#9B9B9B",
+            "personality": "淡定到不行，好像什麼都不在乎，偶爾冒出一句很好笑的話",
+            "background": "名字在點名單上，但幾乎沒人看過他，傳說他同時在做新創",
+            "speech_style": "句子很短、很平淡，常說「喔」「教授好，我是有修這堂課的那個」「那……可以嗎」",
+            "request_habit": "平常消失，期中或期末突然出現，要求補簽到、補考或通融",
+            "values_fairness": false
+        }
+    ],
+    "npcs": [
+        {
+            "id": "office",
+            "name": "系辦王姐",
+            "type": "系辦助理",
+            "emoji": "🗂️",
+            "color": "#50E3C2",
+            "personality": "效率超高、見過大風大浪，人很好但永遠在趕公文",
+            "background": "在系辦待了二十年，全系老師的行程她都記得",
+            "speech_style": "講話很快、很實際，常說「老師，跟你說一下喔」「這個今天要喔」"
+        },
+        {
+            "id": "ta",
+            "name": "助教小周",
+            "type": "課程助教",
+            "emoji": "🧑‍💻",
+            "color": "#F8E71C",
+            "personality": "碩二，忙論文又要批作業，常常處在崩潰邊緣，但很挺教授",
+            "background": "教授的指導學生，同時兼這門課的助教",
+            "speech_style": "講話有點喪又有點好笑，常說「老師……」「我先說結論」「我快不行了」"
+        }
+    ]
+}

@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.claude/
+.env
+
+# keep only the sample full-semester run in the repository
+output/runs/*
+!output/runs/20261208_180942_425/

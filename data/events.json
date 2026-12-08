@@ -1,0 +1,865 @@
+[
+    {
+        "id": "g_one_point",
+        "category": "grade",
+        "title": "只差一分",
+        "background": "學期成績剛算出來，學生差一點點就及格，跑來研究室門口堵教授。",
+        "speakers": [
+            "han",
+            "en",
+            "xuan"
+        ],
+        "weeks": [
+            16,
+            18
+        ],
+        "dialogue": "教授拜託啦，我真的只差一分欸，可以撈一下嗎？",
+        "choices": [
+            {
+                "text": "不行，成績照規定算，差一分也是差。",
+                "stance": "principle"
+            },
+            {
+                "text": "好啦好啦，這次幫你加一分，下不為例。",
+                "stance": "compromise"
+            },
+            {
+                "text": "給你補交一份作業，做得好就有機會。",
+                "stance": "conditional"
+            },
+            {
+                "text": "你上次也說只差一分欸。",
+                "stance": "humor"
+            }
+        ]
+    },
+    {
+        "id": "g_makeup_exam",
+        "category": "grade",
+        "title": "期中考睡過頭",
+        "background": "期中考剛結束，有學生完全沒出現，事後跑來問能不能補考。",
+        "speakers": [
+            "xuan",
+            "en"
+        ],
+        "weeks": [
+            9,
+            11
+        ],
+        "dialogue": "教授……我期中考那天鬧鐘沒響，可以補考嗎？",
+        "choices": [
+            {
+                "text": "沒有正當理由不能補考，這次就算零分。",
+                "stance": "principle"
+            },
+            {
+                "text": "好吧，下週找時間補考。",
+                "stance": "compromise"
+            },
+            {
+                "text": "可以補考，但成績打八折。",
+                "stance": "conditional"
+            },
+            {
+                "text": "去系辦問補考辦法，照程序走。",
+                "stance": "delegate"
+            }
+        ]
+    },
+    {
+        "id": "g_regrade",
+        "category": "grade",
+        "title": "期中考改錯了？",
+        "background": "期中考考卷發回來，有學生拿著考卷說有一題被改錯。",
+        "speakers": [
+            "qing",
+            "han2"
+        ],
+        "weeks": [
+            10,
+            12
+        ],
+        "dialogue": "教授不好意思，第三題我覺得我的寫法也對，可以再看一次嗎？",
+        "choices": [
+            {
+                "text": "評分標準公布過了，不再調整。",
+                "stance": "principle"
+            },
+            {
+                "text": "好，我直接幫你加回來。",
+                "stance": "compromise"
+            },
+            {
+                "text": "我重看一次，如果真的改錯，全班同樣寫法的都一起調。",
+                "stance": "conditional"
+            },
+            {
+                "text": "先拿去給助教看，他改的。",
+                "stance": "delegate"
+            }
+        ]
+    },
+    {
+        "id": "g_extra_credit",
+        "category": "grade",
+        "title": "有沒有加分作業",
+        "background": "期末快到了，學生來問有沒有什麼方法可以多拿一點分數。",
+        "speakers": [
+            "han",
+            "hao",
+            "xuan"
+        ],
+        "weeks": [
+            13,
+            16
+        ],
+        "dialogue": "教授，有沒有加分作業啊？什麼都可以，我很認真的。",
+        "choices": [
+            {
+                "text": "沒有加分作業，把期末考準備好比較實在。",
+                "stance": "principle"
+            },
+            {
+                "text": "好啊，寫一篇心得就加五分。",
+                "stance": "compromise"
+            },
+            {
+                "text": "開放全班做一份進階題，加分有上限。",
+                "stance": "conditional"
+            },
+            {
+                "text": "加分作業有啊，叫做期末考。",
+                "stance": "humor"
+            }
+        ]
+    },
+    {
+        "id": "c_add_course",
+        "category": "course",
+        "title": "拜託加簽",
+        "background": "開學第一週，課程早就額滿，教室後面站滿想加簽的人。",
+        "speakers": [
+            "hao"
+        ],
+        "weeks": [
+            1,
+            2
+        ],
+        "dialogue": "教授，可以幫我加簽嗎？我保證不會佔位子，我站著上也可以。",
+        "choices": [
+            {
+                "text": "人數已經滿了，真的沒辦法。",
+                "stance": "principle"
+            },
+            {
+                "text": "好啦，簽單拿來。",
+                "stance": "compromise"
+            },
+            {
+                "text": "先旁聽兩週，有人退選就讓你遞補。",
+                "stance": "conditional"
+            },
+            {
+                "text": "加簽要走系上系統，去系辦登記。",
+                "stance": "delegate"
+            }
+        ]
+    },
+    {
+        "id": "c_drop",
+        "category": "course",
+        "title": "要不要停修",
+        "background": "停修期限快到了，學生期中考考很差，猶豫要不要停修。",
+        "speakers": [
+            "xuan",
+            "han",
+            "en"
+        ],
+        "weeks": [
+            8,
+            10
+        ],
+        "dialogue": "教授，我期中考爆了……你覺得我現在停修比較好嗎？",
+        "choices": [
+            {
+                "text": "這要你自己決定，我只能說期末會更難。",
+                "stance": "principle"
+            },
+            {
+                "text": "別停修，我期末會斟酌一下。",
+                "stance": "compromise"
+            },
+            {
+                "text": "如果你接下來作業都準時交，還有機會，我們訂個計畫。",
+                "stance": "conditional"
+            },
+            {
+                "text": "去找導師或課務組談談比較好。",
+                "stance": "delegate"
+            }
+        ]
+    },
+    {
+        "id": "c_exam_ratio",
+        "category": "course",
+        "title": "期中考比例太高",
+        "background": "開學公布評分方式，期中考佔 40%，有學生代表全班來表達意見。",
+        "speakers": [
+            "han2"
+        ],
+        "weeks": [
+            1,
+            4
+        ],
+        "dialogue": "教授，期中考佔 40% 太高了吧，可以改成 20% 嗎？其他老師都差不多這樣。",
+        "choices": [
+            {
+                "text": "評分方式寫在課綱，不會改。",
+                "stance": "principle"
+            },
+            {
+                "text": "好，那就改成 20%，作業比例拉高。",
+                "stance": "compromise"
+            },
+            {
+                "text": "改成 30%，但多一次小考分散風險。",
+                "stance": "conditional"
+            },
+            {
+                "text": "下課來投票，全班決定。",
+                "stance": "delegate"
+            }
+        ]
+    },
+    {
+        "id": "c_deadline_extend",
+        "category": "course",
+        "title": "作業可以延一個月嗎",
+        "background": "這週的作業比較難，截止日是週五，學生來要求延期。",
+        "speakers": [
+            "xuan",
+            "han2",
+            "han"
+        ],
+        "weeks": [
+            4,
+            14
+        ],
+        "dialogue": "教授，這次作業太難了，可以延後一個月嗎？",
+        "choices": [
+            {
+                "text": "截止日不變，有問題可以來問。",
+                "stance": "principle"
+            },
+            {
+                "text": "好，延一個月。",
+                "stance": "compromise"
+            },
+            {
+                "text": "全班延一週，但不能再延。",
+                "stance": "conditional"
+            },
+            {
+                "text": "一個月？那期末考也一起延嗎？",
+                "stance": "humor"
+            }
+        ]
+    },
+    {
+        "id": "c_report_instead",
+        "category": "course",
+        "title": "報告代替考試",
+        "background": "學生覺得自己不擅長考試，想用期末報告代替期末考。",
+        "speakers": [
+            "xuan",
+            "hao",
+            "han2"
+        ],
+        "weeks": [
+            3,
+            12
+        ],
+        "dialogue": "教授，我這學期真的很忙，可以讓我用期末報告代替考試嗎？",
+        "choices": [
+            {
+                "text": "考試就是考試，大家都一樣。",
+                "stance": "principle"
+            },
+            {
+                "text": "可以啊，報告寫好一點就好。",
+                "stance": "compromise"
+            },
+            {
+                "text": "報告可以，但要上台報告加口試。",
+                "stance": "conditional"
+            },
+            {
+                "text": "忙的話，要不要考慮下學期再修？",
+                "stance": "humor"
+            }
+        ]
+    },
+    {
+        "id": "a_forgot_signin",
+        "category": "attendance",
+        "title": "忘記簽到",
+        "background": "點名單上有幾次缺席，學生說自己其實都有來。",
+        "speakers": [
+            "en",
+            "han",
+            "xuan"
+        ],
+        "weeks": [
+            2,
+            15
+        ],
+        "dialogue": "教授，我都有來上課，只是忘記簽到，可以補登記嗎？",
+        "choices": [
+            {
+                "text": "簽到就是出席紀錄，沒簽就是沒來。",
+                "stance": "principle"
+            },
+            {
+                "text": "好，我幫你補。",
+                "stance": "compromise"
+            },
+            {
+                "text": "你說說看那天我上了什麼，答得出來就補。",
+                "stance": "conditional"
+            },
+            {
+                "text": "可是我那天好像沒看到你欸。",
+                "stance": "humor"
+            }
+        ]
+    },
+    {
+        "id": "a_late",
+        "category": "attendance",
+        "title": "又遲到了",
+        "background": "有學生連續三週遲到半小時，進教室還會撞到椅子。",
+        "speakers": [
+            "xuan",
+            "han"
+        ],
+        "weeks": [
+            3,
+            14
+        ],
+        "dialogue": "教授抱歉抱歉，公車又沒來……",
+        "choices": [
+            {
+                "text": "再遲到就算缺席，這是最後一次提醒。",
+                "stance": "principle"
+            },
+            {
+                "text": "沒關係啦，有來就好。",
+                "stance": "compromise"
+            },
+            {
+                "text": "以後遲到的人下課幫忙擦白板。",
+                "stance": "conditional"
+            },
+            {
+                "text": "公車也連續三週沒來嗎？",
+                "stance": "humor"
+            }
+        ]
+    },
+    {
+        "id": "a_absent",
+        "category": "attendance",
+        "title": "缺席太多",
+        "background": "學生已經缺席超過三分之一，照規定可能扣考。",
+        "speakers": [
+            "en",
+            "xuan"
+        ],
+        "weeks": [
+            5,
+            15
+        ],
+        "dialogue": "教授好，我是有修這堂課的那個……聽說我快被扣考了？",
+        "choices": [
+            {
+                "text": "照規定，缺課超過三分之一就扣考。",
+                "stance": "principle"
+            },
+            {
+                "text": "這次先不算，之後要來。",
+                "stance": "compromise"
+            },
+            {
+                "text": "接下來全勤加交一份補充作業，就不扣考。",
+                "stance": "conditional"
+            },
+            {
+                "text": "請你去系辦確認請假紀錄。",
+                "stance": "delegate"
+            }
+        ]
+    },
+    {
+        "id": "s_solo_group",
+        "category": "social",
+        "title": "想自己一組",
+        "background": "期末專題分組，學生跟被分到的組員完全不熟。",
+        "speakers": [
+            "en",
+            "qing"
+        ],
+        "weeks": [
+            3,
+            6
+        ],
+        "dialogue": "教授，我跟組員完全不熟，可以讓我自己一組嗎？",
+        "choices": [
+            {
+                "text": "團隊合作也是課程的一部分，照分組走。",
+                "stance": "principle"
+            },
+            {
+                "text": "好，你自己一組。",
+                "stance": "compromise"
+            },
+            {
+                "text": "先跟組員開一次會，兩週後還是不行再說。",
+                "stance": "conditional"
+            },
+            {
+                "text": "不熟才要認識啊，這叫社會化。",
+                "stance": "humor"
+            }
+        ]
+    },
+    {
+        "id": "s_freeloader",
+        "category": "social",
+        "title": "組員一直躺",
+        "background": "專題進度報告前，學生來抱怨組員什麼都不做。",
+        "speakers": [
+            "qing",
+            "han2",
+            "hao"
+        ],
+        "weeks": [
+            6,
+            15
+        ],
+        "dialogue": "教授，同組有人一直躺，都不做事，可以把他踢出去嗎？",
+        "choices": [
+            {
+                "text": "不能踢人，組內問題自己溝通。",
+                "stance": "principle"
+            },
+            {
+                "text": "可以，直接把他移出你們組。",
+                "stance": "compromise"
+            },
+            {
+                "text": "加一份組員互評，分數按貢獻調整。",
+                "stance": "conditional"
+            },
+            {
+                "text": "讓助教先找那位同學談談。",
+                "stance": "delegate"
+            }
+        ]
+    },
+    {
+        "id": "s_classmate_complaint",
+        "category": "social",
+        "title": "這樣不公平吧",
+        "background": "有學生聽說教授幫某些人開了特例，覺得對其他人不公平。",
+        "speakers": [
+            "qing",
+            "han2"
+        ],
+        "weeks": [
+            5,
+            17
+        ],
+        "dialogue": "教授不好意思，我聽說有人可以補交，那我們準時交的人怎麼辦？",
+        "choices": [
+            {
+                "text": "你說得對，之後一律不開特例。",
+                "stance": "principle"
+            },
+            {
+                "text": "那你們也都可以補交，大家一樣。",
+                "stance": "compromise"
+            },
+            {
+                "text": "準時交的人另外加分，補交的要扣分。",
+                "stance": "conditional"
+            },
+            {
+                "text": "個別同學的狀況我不方便說。",
+                "stance": "delegate"
+            }
+        ]
+    },
+    {
+        "id": "s_appeal",
+        "category": "social",
+        "title": "學生申訴",
+        "background": "學生對成績或評分方式不滿，揚言要走正式申訴程序。",
+        "speakers": [
+            "han2",
+            "hao"
+        ],
+        "weeks": [
+            10,
+            18
+        ],
+        "dialogue": "教授，我覺得這個評分真的不太合理，我在考慮要去申訴。",
+        "choices": [
+            {
+                "text": "可以啊，申訴是你的權利，我照規定處理。",
+                "stance": "principle"
+            },
+            {
+                "text": "先不要申訴啦，我們私下調整一下。",
+                "stance": "compromise"
+            },
+            {
+                "text": "你把有問題的地方寫下來，我們一條一條看。",
+                "stance": "conditional"
+            },
+            {
+                "text": "申訴表在系辦，王姐會幫你。",
+                "stance": "delegate"
+            }
+        ]
+    },
+    {
+        "id": "ad_room_change",
+        "category": "admin",
+        "title": "教室要換了",
+        "background": "系辦通知原本的教室要整修，下週起換到另一棟最遠的教室。",
+        "speakers": [
+            "office"
+        ],
+        "weeks": [
+            2,
+            10
+        ],
+        "dialogue": "老師，跟你說一下喔，你那間教室下週要整修，要換到工學院最裡面那間。",
+        "choices": [
+            {
+                "text": "好，我自己通知學生。",
+                "stance": "principle"
+            },
+            {
+                "text": "可以幫我爭取近一點的教室嗎？拜託。",
+                "stance": "compromise"
+            },
+            {
+                "text": "那我改線上上課兩週好了。",
+                "stance": "conditional"
+            },
+            {
+                "text": "請助教幫忙發公告。",
+                "stance": "delegate"
+            }
+        ]
+    },
+    {
+        "id": "ad_meeting",
+        "category": "admin",
+        "title": "臨時系務會議",
+        "background": "系主任臨時召開會議，時間剛好撞到上課。",
+        "speakers": [
+            "office"
+        ],
+        "weeks": [
+            4,
+            16
+        ],
+        "dialogue": "老師，主任說明天下午臨時開系務會議，大家都要到喔。",
+        "choices": [
+            {
+                "text": "上課比較重要，我請假不去開會。",
+                "stance": "principle"
+            },
+            {
+                "text": "好，那我停課一次去開會。",
+                "stance": "compromise"
+            },
+            {
+                "text": "我上完前半堂再去開會，後半堂讓學生自習。",
+                "stance": "conditional"
+            },
+            {
+                "text": "請助教代課。",
+                "stance": "delegate"
+            }
+        ]
+    },
+    {
+        "id": "ad_office_notice",
+        "category": "admin",
+        "title": "系辦的催命符",
+        "background": "系辦通知成績要提早送出，教學大綱也要補交新版。",
+        "speakers": [
+            "office"
+        ],
+        "weeks": [
+            12,
+            18
+        ],
+        "dialogue": "老師，教學大綱新版本今天要交喔，成績也要提早一週送。",
+        "choices": [
+            {
+                "text": "今晚熬夜弄完。",
+                "stance": "principle"
+            },
+            {
+                "text": "可以晚兩天嗎？拜託。",
+                "stance": "compromise"
+            },
+            {
+                "text": "大綱今天交，成績照原本時間送。",
+                "stance": "conditional"
+            },
+            {
+                "text": "請助教先幫忙整理。",
+                "stance": "delegate"
+            }
+        ]
+    },
+    {
+        "id": "sp_drink",
+        "category": "special",
+        "title": "學生送飲料",
+        "background": "學生拎著一杯手搖飲出現在研究室門口。",
+        "speakers": [
+            "han",
+            "hao",
+            "xuan"
+        ],
+        "weeks": [
+            4,
+            16
+        ],
+        "dialogue": "教授，這杯請你喝！半糖少冰，沒有別的意思啦。",
+        "bias": {
+            "stress": -3
+        },
+        "choices": [
+            {
+                "text": "謝謝，但我不能收，你自己喝吧。",
+                "stance": "principle"
+            },
+            {
+                "text": "哇謝啦，剛好口渴。",
+                "stance": "compromise"
+            },
+            {
+                "text": "收下，但我也請你一杯，扯平。",
+                "stance": "conditional"
+            },
+            {
+                "text": "沒有別的意思的話，為什麼是期末前送？",
+                "stance": "humor"
+            }
+        ]
+    },
+    {
+        "id": "sp_petition",
+        "category": "special",
+        "title": "全班聯合請願",
+        "background": "全班在群組發起連署，請教授縮小期末考範圍。",
+        "speakers": [
+            "han2",
+            "hao"
+        ],
+        "weeks": [
+            7,
+            16
+        ],
+        "dialogue": "教授，我是代表大家來的，全班都希望期末考範圍可以縮小一點。",
+        "choices": [
+            {
+                "text": "範圍照原本的，這是課程要求。",
+                "stance": "principle"
+            },
+            {
+                "text": "好，只考後半段。",
+                "stance": "compromise"
+            },
+            {
+                "text": "範圍不變，但我加開一次複習課。",
+                "stance": "conditional"
+            },
+            {
+                "text": "全班都希望？那我也希望你們全班都考一百分。",
+                "stance": "humor"
+            }
+        ]
+    },
+    {
+        "id": "sp_evaluation",
+        "category": "special",
+        "title": "期中教學評量",
+        "background": "期中教學評量結果出來了，助教拿著意見表來研究室。",
+        "speakers": [
+            "ta"
+        ],
+        "weeks": [
+            9,
+            11
+        ],
+        "dialogue": "老師……評量出來了，我先說結論，有人說你講太快，還有人說你太嚴格。",
+        "choices": [
+            {
+                "text": "照原本的步調，好的課本來就有難度。",
+                "stance": "principle"
+            },
+            {
+                "text": "那我放慢一點、考試簡單一點。",
+                "stance": "compromise"
+            },
+            {
+                "text": "每堂課最後留十分鐘問答，其他不變。",
+                "stance": "conditional"
+            },
+            {
+                "text": "你幫我整理一下重點就好，我不想看全部。",
+                "stance": "delegate"
+            }
+        ]
+    },
+    {
+        "id": "sp_ghost_appears",
+        "category": "special",
+        "title": "神秘學生現身",
+        "background": "一整學期沒出現過的學生，突然在期末出現在教室第一排。",
+        "speakers": [
+            "en"
+        ],
+        "weeks": [
+            15,
+            18
+        ],
+        "dialogue": "教授好，我是有修這堂課的那個。期末考範圍是哪裡啊？",
+        "choices": [
+            {
+                "text": "範圍公告在系統上，缺的課自己補。",
+                "stance": "principle"
+            },
+            {
+                "text": "我等一下把重點傳給你。",
+                "stance": "compromise"
+            },
+            {
+                "text": "你先把前面的作業補完，我再告訴你重點。",
+                "stance": "conditional"
+            },
+            {
+                "text": "同學你好，請問你是？",
+                "stance": "humor"
+            }
+        ]
+    },
+    {
+        "id": "sp_ta_burnout",
+        "category": "special",
+        "title": "助教快崩潰了",
+        "background": "助教同時要寫論文、改作業、回學生訊息，在研究室門口快哭出來。",
+        "speakers": [
+            "ta"
+        ],
+        "weeks": [
+            8,
+            16
+        ],
+        "dialogue": "老師……我先說結論，這週的作業我可能改不完了。",
+        "choices": [
+            {
+                "text": "這是助教的工作，再撐一下。",
+                "stance": "principle"
+            },
+            {
+                "text": "這次作業不改了，大家直接給分。",
+                "stance": "compromise"
+            },
+            {
+                "text": "我幫你改一半，你論文先顧好。",
+                "stance": "conditional"
+            },
+            {
+                "text": "去系辦申請多一位工讀生。",
+                "stance": "delegate"
+            }
+        ]
+    },
+    {
+        "id": "c_final_report_crash",
+        "category": "course",
+        "title": "期末報告檔案壞了",
+        "background": "期末報告截止前一小時，學生的檔案突然打不開，雲端也沒同步。",
+        "speakers": [
+            "xuan",
+            "hao",
+            "han"
+        ],
+        "weeks": [
+            15,
+            18
+        ],
+        "dialogue": "教授……我的期末報告檔案壞掉了，雲端也沒存到，可以再給我幾天嗎？",
+        "choices": [
+            {
+                "text": "截止就是截止，交你現在有的版本。",
+                "stance": "principle"
+            },
+            {
+                "text": "好啦，給你三天重做。",
+                "stance": "compromise"
+            },
+            {
+                "text": "今天先交大綱和草稿，完整版晚兩天交，但會扣一點分。",
+                "stance": "conditional"
+            },
+            {
+                "text": "雲端沒同步？那你這學期的作業是怎麼交的？",
+                "stance": "humor"
+            }
+        ]
+    },
+    {
+        "id": "s_peer_review",
+        "category": "social",
+        "title": "組員互評炸鍋",
+        "background": "期末專題的組員互評一公布，組內有人給彼此打超低分，吵到群組裡。",
+        "speakers": [
+            "qing",
+            "han2",
+            "hao"
+        ],
+        "weeks": [
+            15,
+            18
+        ],
+        "dialogue": "教授，組員互評有人亂打分數，這樣真的會影響我們的成績欸。",
+        "choices": [
+            {
+                "text": "互評規則開學就講過了，分數照算。",
+                "stance": "principle"
+            },
+            {
+                "text": "好，那這次互評就不算分。",
+                "stance": "compromise"
+            },
+            {
+                "text": "每個人附上貢獻證明，我再決定互評要不要調整。",
+                "stance": "conditional"
+            },
+            {
+                "text": "請助教先看一下各組的貢獻紀錄。",
+                "stance": "delegate"
+            }
+        ]
+    }
+]
